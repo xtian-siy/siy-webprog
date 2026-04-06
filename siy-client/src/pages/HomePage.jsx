@@ -1,13 +1,13 @@
-import Button from '../components/button';
-import f1Page from '../assets/TheHomeStretch.jpg';
-import PhFlag from '../assets/PHFLAG.jpg';
-import LdnFlag from '../assets/LONDONFLAG.png';
-import MFlag from '../assets/Monaco.jpg';
-import USAFlag from '../assets/USA.png';
+import Button from '../components/Button';
+import f1Page from '../assets/pics/TheHomeStretch.jpg';
+import PhFlag from '../assets/pics/PHFLAG.jpg';
+import LdnFlag from '../assets/pics/LONDONFLAG.png';
+import MFlag from '../assets/pics/Monaco.jpg';
+import USAFlag from '../assets/pics/USA.png';
 
-import Charles from '../assets/Charles.jpg';     
-import Lewis from '../assets/Lewis1.jpg';
-import Max from '../assets/Max.jpg';
+import Charles from '../assets/pics/Charles.jpg';     
+import Lewis from '../assets/pics/Lewis1.jpg';
+import Max from '../assets/pics/Max.jpg';
 
 const HomePage = () => {
     return (

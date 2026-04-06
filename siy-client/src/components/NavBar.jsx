@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import logo from '../assets/F1.png';
+import logo from '../assets/svg/f1Logo.svg';
 
 const links = [
     { label: 'Home', to: '/' },
@@ -22,7 +22,8 @@ const NavBar = () => {
                 <NavLink to="/" className="flex items-center gap-3">
                     <div className="space-y-0.5">
                        
-                        <img src={logo} alt="Logo" className="h-11 w-15 border-1 border-zinc-100 bg-zinc-900" />
+                        <img src={logo} alt="Logo" className="h-11 w-15 border-1 bg-zinc-900" />
+                        
                     </div>
                 </NavLink>
 

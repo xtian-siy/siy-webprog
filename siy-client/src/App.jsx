@@ -3,10 +3,10 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 // HomePage Structure
 import Layout from './components/Layout';
 import ArticlePage from './pages/ArticlePage';
+import ArticleListPage from './pages/ArticleListPage';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
-
-
+import NotFoundPage from './pages/NotFoundPage';
 
 
 
@@ -14,9 +14,12 @@ const routes = [
   {
     path: '/',
     element: <Layout />,
+    // Error Element 
+    errorElement: <NotFoundPage />,
     children: [
       {
-        path: '',
+        //Path Declaration
+        path: '/',
         element: <HomePage />,
       },
       {
@@ -25,8 +28,12 @@ const routes = [
       },
       {
         path: 'articles',
-        element: <ArticlePage />,
+        element: <ArticleListPage />,
       },
+      {
+        path: '/articles/:name', //-->articles/learn-react
+        element: <ArticlePage />
+      }
     ],
   },
 ];
