@@ -1,11 +1,9 @@
-import Button from '../components/Button';
-import Race from '../assets/pics/Race.jpg';
-
-import Snap1 from '../assets/pics/Snap1.jpg';
-import Snap2 from '../assets/pics/Snap2.jpg';
-import Snap3 from '../assets/pics/Snap3.jpg';
-import Snap4 from '../assets/pics/Snap4.jpg';
-
+import Snap1 from '../../assets/pics/Snap1.jpg';
+import Snap2 from '../../assets/pics/Snap2.jpg';
+import Snap3 from '../../assets/pics/Snap3.jpg';
+import Snap4 from '../../assets/pics/Snap4.jpg';
+import Race from '../../assets/pics/Race.jpg';
+import Button from '../../components/Button';
 
 const AboutPage = () => {
     return (

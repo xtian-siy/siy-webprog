@@ -1,13 +1,13 @@
-import Button from '../components/Button';
-import f1Page from '../assets/pics/TheHomeStretch.jpg';
-import PhFlag from '../assets/pics/PHFLAG.jpg';
-import LdnFlag from '../assets/pics/LONDONFLAG.png';
-import MFlag from '../assets/pics/Monaco.jpg';
-import USAFlag from '../assets/pics/USA.png';
+import f1Page from '../../assets/pics/TheHomeStretch.jpg';
+import PhFlag from '../../assets/pics/PHFLAG.jpg';
+import LdnFlag from '../../assets/pics/LONDONFLAG.png';
+import MFlag from '../../assets/pics/Monaco.jpg';
+import USAFlag from '../../assets/pics/USA.png';
 
-import Charles from '../assets/pics/Charles.jpg';     
-import Lewis from '../assets/pics/Lewis1.jpg';
-import Max from '../assets/pics/Max.jpg';
+import Charles from '../../assets/pics/Charles.jpg';
+import Lewis from '../../assets/pics/Lewis1.jpg';
+import Max from '../../assets/pics/Max.jpg';
+import Button from '../../components/Button';
 
 const HomePage = () => {
     return (
@@ -95,7 +95,7 @@ const HomePage = () => {
                             <img className="w-full h-full object-cover" src={Charles} alt="Charles Leclerc" /></div>
                         <h3 className="mt-4 text-lg font-semibold text-zinc-900">Charles Leclerc</h3>
                         <p className="mt-3 text-sm leading-6 text-zinc-600">
-                        Charles Marc Hervé Perceval Leclerc is a Monégasque racing driver who competes in Formula One for Ferrari.                        </p>
+                            Charles Marc Hervé Perceval Leclerc is a Monégasque racing driver who competes in Formula One for Ferrari.                        </p>
                         <Button className="mt-4" variant="primary">Get to know him</Button>
                     </article>
 
@@ -104,8 +104,8 @@ const HomePage = () => {
                             <img className="w-full h-full object-cover" src={Lewis} alt="Lewis Hamilton" />
                         </div>
                         <h3 className="mt-4 text-lg font-semibold text-zinc-900">Lewis Hamilton</h3>
-                        <p className="mt-3 text-sm leading-6 text-zinc-600">    
-                            Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. 
+                        <p className="mt-3 text-sm leading-6 text-zinc-600">
+                            Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari.
                         </p>
                         <Button className="mt-4" variant="primary">Get to know him</Button>
                     </article>

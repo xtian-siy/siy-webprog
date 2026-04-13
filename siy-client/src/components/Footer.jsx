@@ -28,8 +28,8 @@ const footerSocialClassName = 'flex h-10 w-10 items-center justify-center rounde
 
 const Footer = () => {
     return (
-        <footer className="border-t-2 border-zinc-100 bg-black/95 backdrop-blur-sm">
-            <div className="mx-auto flex max-w-6xl items-center-safe justify-between gap-4 px-4 py-6 sm:px-6 lg:px-8">
+        <footer className="border-t-2 border-zinc-100 bg-black/95 backdrop-blur-sm ">
+            <div className="mx-auto flex max-w-6xl items-center-safe justify-between gap-4 px-4 py-16 sm:px-6 lg:px-8">
 
                 <NavLink to="/" className="flex items-start gap-3">
                     <div className="space-y-0.5">

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import Button from './Button';
 
-
 const ArticleList = ({ articles }) => {
   return (
     <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">

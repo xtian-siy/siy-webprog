@@ -1,7 +1,7 @@
-import Button from '../components/Button';
-import ArticleList from '../components/ArticleList';
-import articles from '../assets/article-content.js';
 
+import ArticleList from '../../components/ArticleList';
+import articles from '../../assets/article-content.js';
+import Button from '../../components/Button';
 
 const ArticleListPage = () => {
     return (
@@ -29,8 +29,8 @@ const ArticleListPage = () => {
                     <h2 className="mt-2 text-2xl font-semibold text-zinc-900">Formula 1 Guide</h2>
                 </div>
 
-               
-             <ArticleList articles={articles} />   
+
+                <ArticleList articles={articles} />
             </section>
         </div>
     );
