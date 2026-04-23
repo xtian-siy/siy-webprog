@@ -1,8 +1,8 @@
-import Snap1 from '../../assets/pics/Snap1.jpg';
-import Snap2 from '../../assets/pics/Snap2.jpg';
-import Snap3 from '../../assets/pics/Snap3.jpg';
-import Snap4 from '../../assets/pics/Snap4.jpg';
-import Race from '../../assets/pics/Race.jpg';
+import Snap1 from '../../assets/img/Snap1.jpg';
+import Snap2 from '../../assets/img/Snap2.jpg';
+import Snap3 from '../../assets/img/Snap3.jpg';
+import Snap4 from '../../assets/img/Snap4.jpg';
+import Race from '../../assets/img/Race.jpg';
 import Button from '../../components/Button';
 
 const AboutPage = () => {

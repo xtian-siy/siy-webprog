@@ -1,4 +1,4 @@
-import sidImage from '../assets/pics/sid.jpg'; 
+import sidImage from '../assets/img/sid.jpg';
 
 function NotFoundPage() {
     return (

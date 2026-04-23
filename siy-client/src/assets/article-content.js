@@ -1,8 +1,8 @@
-import H1 from '../assets/pics/H1.jpg'
-import H2 from '../assets/pics/H2.png';
-import H3 from '../assets/pics/H3.jpg';
-import H4 from '../assets/pics/H4.jpg';
-import H5 from '../assets/pics/H5.jpg';
+import H1 from '../assets/img/H1.jpg'
+import H2 from '../assets/img/H2.png';
+import H3 from '../assets/img/H3.jpg';
+import H4 from '../assets/img/H4.jpg';
+import H5 from '../assets/img/H5.jpg';
 
 
 const articles = [
@@ -11,7 +11,6 @@ const articles = [
     title: "Formula 1 Academy", // String
     image: H1, // String
     imageName: "Article 01", // String
-    
     // List --> String
     content: [
       "Read the next generation of Formula 1 stars in the F1 Academy.",
