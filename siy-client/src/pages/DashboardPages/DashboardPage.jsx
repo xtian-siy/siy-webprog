@@ -134,6 +134,7 @@ function DashboardPage() {
                         xAxis={[{ data: ['Q1', 'Q2', 'Q3', 'Q4'], scaleType: 'band', label: 'Quarters' }]}
                     />
                 </Box>
+
                 <Box sx={chartBox}>
                     <PieChart
                         series={[{

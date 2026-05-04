@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router-dom';
 
+
 const AuthLayout = () => {
     return (
         <section className="min-h-screen bg-zinc-100 text-zinc-900">
@@ -20,6 +21,10 @@ const AuthLayout = () => {
             </div>
         </section>
     );
+
+
 };
+
+
 
 export default AuthLayout;
