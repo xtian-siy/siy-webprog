@@ -1,0 +1,30 @@
+{
+  "name": "siy_webprog",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000s\u0000i\u0000y\u0000-\u0000w\u0000e\u0000b\u0000p\u0000r\u0000o\u0000g\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xtian-siy/siy-webprog.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xtian-siy/siy-webprog/issues"
+  },
+  "homepage": "https://github.com/xtian-siy/siy-webprog#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2"
+  }
+}

@@ -4,7 +4,7 @@ import articles from '../../data/article-content.js'
 
 function ArticlePage() {
   const { name } = useParams();
-  const article = articles.find(article => article.name === name);
+ const article = articles.find(article => article.name === name);
 
   if (!article) {
     return (

@@ -1,33 +1,3 @@
-// import React, { useState } from "react";
-// import { Outlet, Link, useLocation, useNavigate } from "react-router-dom";
-// import { styled, createTheme, alpha } from "@mui/material/styles";
-// import Box from "@mui/material/Box";
-// import MuiDrawer from "@mui/material/Drawer";
-// import MuiAppBar from "@mui/material/AppBar";
-// import Toolbar from "@mui/material/Toolbar";
-// import List from "@mui/material/List";
-// import CssBaseline from "@mui/material/CssBaseline";
-// import Typography from "@mui/material/Typography";
-// import Divider from "@mui/material/Divider";
-// import IconButton from "@mui/material/IconButton";
-// import MenuIcon from "@mui/icons-material/Menu";
-// import SearchIcon from "@mui/icons-material/Search";
-// import InputBase from "@mui/material/InputBase";
-// import ChevronLeftIcon from "@mui/icons-material/ChevronLeft";
-// import ChevronRightIcon from "@mui/icons-material/ChevronRight";
-// import ListItem from "@mui/material/ListItem";
-// import ListItemButton from "@mui/material/ListItemButton";
-// import ListItemIcon from "@mui/material/ListItemIcon";
-// import ListItemText from "@mui/material/ListItemText";
-// import DashboardIcon from "@mui/icons-material/Dashboard";
-// import PeopleIcon from "@mui/icons-material/People";
-// import AssessmentIcon from "@mui/icons-material/Assessment";
-// import Button from "@mui/material/Button";
-// import MenuOpenIcon from "@mui/icons-material/MenuOpen";
-// import ArticleIcon from "@mui/icons-material/Article";
-// import ThemeProvider from '@mui/material';
-
-
 import { useState } from 'react';
 import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import {
@@ -47,6 +17,7 @@ import SearchIcon from '@mui/icons-material/Search';
 import DashboardIcon from '@mui/icons-material/Dashboard';
 import AssessmentIcon from '@mui/icons-material/Assessment';
 import PeopleIcon from '@mui/icons-material/People';
+import ArticleIcon from '@mui/icons-material/Article';
 
 const f1Theme = createTheme({
     palette: {
@@ -95,8 +66,6 @@ const f1Theme = createTheme({
 });
 
 
-
-
 // ─── Constants ────────────────────────────────────────────────────────────────
 const drawerWidth = 240;
 
@@ -104,6 +73,7 @@ const dashboardNavItems = [
     { label: 'Dashboard', title: 'Dashboard', to: '/dashboard', icon: DashboardIcon },
     { label: 'Reports', title: 'Reports', to: '/dashboard/reports', icon: AssessmentIcon },
     { label: 'Users', title: 'Users', to: '/dashboard/users', icon: PeopleIcon },
+    { label: 'Articles', title: 'Articles', to: '/dashboard/articles', icon: ArticleIcon },
 ];
 
 // ─── Styled Components ────────────────────────────────────────────────────────
@@ -156,7 +126,7 @@ const AppBar = styled(MuiAppBar, {
 }));
 
 const Drawer = styled(MuiDrawer, {
-    shouldForwardProp: (prop) => prop !== 'open',
+    shouldForwardProp: (prop) => prop !== 'open' && prop !== 'PaperProps'
 })(({ theme, open }) => ({
     width: drawerWidth,
     flexShrink: 0,
@@ -257,7 +227,12 @@ const DashLayout = () => {
                         <Button
                             variant="outlined"
                             size="small"
-                            onClick={() => navigate('/')}
+                            onClick={() => {
+                                localStorage.removeItem('token');
+                                localStorage.removeItem('firstName');
+                                localStorage.removeItem('type');
+                                navigate('/auth/signin');
+                            }}
                             sx={{ borderRadius: 2, fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}
                         >
                             Logout
@@ -320,10 +295,12 @@ const DashLayout = () => {
                                     </ListItemIcon>
                                     <ListItemText
                                         primary={label}
-                                        primaryTypographyProps={{
-                                            fontSize: 13,
-                                            fontWeight: 600,
-                                            letterSpacing: '0.05em',
+                                        slotProps={{
+                                            primary: {
+                                                fontSize: 13,
+                                                fontWeight: 600,
+                                                letterSpacing: '0.05em',
+                                            }
                                         }}
                                         sx={{ opacity: open ? 1 : 0 }}
                                     />

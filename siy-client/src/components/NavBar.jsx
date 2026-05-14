@@ -90,12 +90,6 @@ const NavBar = () => {
                         </svg>
                     </NavLink>
                 </div>
-
-
-
-
-
-
             </div>
         </header>
     );
