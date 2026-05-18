@@ -1,14 +1,22 @@
 const Article = require('../models/Article');
 
+
 const getArticles = async (req, res) => {
     try {
         const articles = await Article.find();
-        res.json({ articles });
+
+        res.status(200).json({
+            success: true,
+            articles,
+        });
+
     } catch (error) {
-        res.status(500).json({ message: error.message });
+        res.status(500).json({
+            success: false,
+            message: error.message,
+        });
     }
 };
-
 const getArticleByName = async (req, res) => {
     try {
         const article = await Article.findOne({ name: req.params.name });
