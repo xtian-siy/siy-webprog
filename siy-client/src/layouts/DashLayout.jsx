@@ -219,6 +219,17 @@ const DashLayout = () => {
                             {pageTitle}
                         </Typography>
 
+                        <Button
+                            variant="outlined"
+                            size="small"
+                            onClick={() => {
+                                navigate('/');
+                            }}
+                            sx={{ borderRadius: 2, fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}
+                        >
+                            Home
+                        </Button>
+
                         <Search>
                             <SearchIconWrapper><SearchIcon fontSize="small" /></SearchIconWrapper>
                             <StyledInputBase placeholder="Search…" inputProps={{ 'aria-label': 'search' }} />
