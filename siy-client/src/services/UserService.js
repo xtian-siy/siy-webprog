@@ -1,7 +1,6 @@
 import axios from 'axios';
 import constants from '../constants';
 
-const API_URL = 'http://localhost:5000/api/users';
 // API Access to Front-end JSON data transformation or decoder
 const API = axios.create({
   baseURL: `${constants.HOST}/users`,
